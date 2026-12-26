@@ -47,8 +47,10 @@ node mcp-server.mjs
 - [Read the Docs Engineering Documentation](https://engine-firing-order-acoustics.readthedocs.io/en/latest/)
 - [Go Package Docs on pkg.go.dev](https://pkg.go.dev/github.com/naive-one/engine-firing-order-acoustics)
 - [Socket.dev Go Package Profile](https://socket.dev/go/package/github.com/naive-one/engine-firing-order-acoustics)
+- [Crankshaft Geometry & Engine Sound Notes (Blogger)](https://revdynoacoustics.blogspot.com/2026/12/cross-plane-vs-flat-plane-v8-v10-v12-4.html)
 - [Browser Engine Acoustics Engineering Notes (Mataroa)](https://revdyno.mataroa.blog/blog/designing-real-time-browser-car-engine-acoustics-firing-orders-spatial-reverb-over-rev-physics/)
 - [Crankshaft Acoustics Quick Reference on Telegraph](https://telegra.ph/Car-Engine-Firing-Orders--Crankshaft-Acoustics-Reference-V8-V10-V12-Rotary--Boxer-12-26)
+- [RevDyno on Indie Hackers](https://www.indiehackers.com/product/revdyno)
 - [WebsiteLaunches Listing](https://websitelaunches.com/site/carenginesimulator.com)
 
 ## License
