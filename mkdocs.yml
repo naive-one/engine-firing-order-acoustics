@@ -1,0 +1,7 @@
+site_name: Engine Firing Order & Crankshaft Acoustics
+site_description: Open-source automotive firing-order harmonics, 6-speed gear ratios, and spatial exhaust acoustics documentation for RevDyno.
+docs_dir: rtd-docs
+nav:
+  - Overview: index.md
+  - Firing Orders & Harmonics: firing-orders.md
+  - Spatial Exhaust Acoustics: spatial-acoustics.md
