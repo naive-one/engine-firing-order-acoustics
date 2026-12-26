@@ -1,0 +1,6 @@
+{
+  "name": "engine-firing-order-acoustics",
+  "description": "Automotive engine firing-order acoustic calculator, harmonic frequency lookup, and 6-speed ratio MCP server for RevDyno.",
+  "version": "0.1.0",
+  "homepage": "https://carenginesimulator.com/"
+}

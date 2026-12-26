@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "engine-firing-order-acoustics": {
+      "command": "node",
+      "args": ["mcp-server.mjs"]
+    }
+  }
+}

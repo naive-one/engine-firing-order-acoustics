@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Engine Firing Order &amp; Crankshaft Acoustics Reference — RevDyno Open Toolkit</title>
+    <meta
+      name="description"
+      content="Open-source firing-order harmonics, crankshaft pulse frequency calculator, and 6-speed drivetrain dataset for 9 iconic car engines. Companion to RevDyno Car Engine Simulator."
+    />
+    <style>
+      body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #07080a; color: #f3f5f8; line-height: 1.65; }
+      main { max-width: 54rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+      h1, h2 { letter-spacing: -0.02em; }
+      a { color: #ff7a61; }
+      table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.94rem; }
+      th, td { border-bottom: 1px solid #222833; padding: 0.65rem 0.5rem; text-align: left; }
+      th { color: #9ca8ba; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+      code { background: #131820; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.88em; }
+      .cta { display: inline-block; margin-top: 0.5rem; background: #c92a11; color: #fff; text-decoration: none; font-weight: 700; padding: 0.65rem 1.15rem; border-radius: 6px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Engine Firing Order &amp; Crankshaft Acoustics Reference</h1>
+      <p>
+        Open-source Go module, zero-dependency Node CLI, and MCP server documenting firing sequences, primary combustion frequencies, and 6-speed gear ratios across nine classic and exotic automotive engines. Built as the open calculation companion to
+        <a href="https://carenginesimulator.com/">RevDyno Car Engine Simulator</a>.
+      </p>
+      <p><a class="cta" href="https://carenginesimulator.com/">Launch RevDyno Online Simulator &rarr;</a></p>
+
+      <h2>9-Engine Firing Order &amp; Acoustic Matrix</h2>
+      <table>
+        <thead>
+          <tr><th>Engine</th><th>Firing Order</th><th>Redline</th><th>Interactive Audio</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>5.0L Cross-Plane V8</td><td><code>1-5-4-2-6-3-7-8</code></td><td>7,200 RPM</td><td><a href="https://carenginesimulator.com/v8-engine-simulator">V8 Engine Simulator</a></td></tr>
+          <tr><td>4.5L Flat-Plane V8</td><td><code>1-5-3-7-4-8-2-6</code></td><td>9,000 RPM</td><td><a href="https://carenginesimulator.com/v8-engine-simulator">Flat-Plane V8 Audio</a></td></tr>
+          <tr><td>5.2L Naturally Aspirated V10</td><td><code>1-6-5-10-2-7-3-8-4-9</code></td><td>8,700 RPM</td><td><a href="https://carenginesimulator.com/v10-engine-simulator">V10 Engine Simulator</a></td></tr>
+          <tr><td>6.5L Naturally Aspirated V12</td><td><code>1-7-5-11-3-9-6-12-2-8-4-10</code></td><td>9,200 RPM</td><td><a href="https://carenginesimulator.com/v12-engine-simulator">V12 Engine Simulator</a></td></tr>
+          <tr><td>2.6L 4-Rotor Wankel</td><td><code>1-3-2-4 (90&deg;)</code></td><td>10,500 RPM</td><td><a href="https://carenginesimulator.com/rotary-engine-simulator">Rotary Engine Simulator</a></td></tr>
+          <tr><td>2.0L Turbo Inline-4</td><td><code>1-3-4-2</code></td><td>7,500 RPM</td><td><a href="https://carenginesimulator.com/inline-4-engine-simulator">Inline-4 Simulator</a></td></tr>
+          <tr><td>4.0L Flat-6 Boxer</td><td><code>1-6-2-4-3-5</code></td><td>9,000 RPM</td><td><a href="https://carenginesimulator.com/boxer-engine-simulator">Boxer Engine Simulator</a></td></tr>
+          <tr><td>6.7L Turbo Diesel I6</td><td><code>1-5-3-6-2-4</code></td><td>3,400 RPM</td><td><a href="https://carenginesimulator.com/diesel-engine-simulator">Diesel Engine Simulator</a></td></tr>
+          <tr><td>6.2L Supercharged V8</td><td><code>1-8-4-3-6-5-7-2</code></td><td>6,500 RPM</td><td><a href="https://carenginesimulator.com/car-sound-simulator">9-Engine Soundboard</a></td></tr>
+        </tbody>
+      </table>
+
+      <h2>Additional Resources</h2>
+      <ul>
+        <li><a href="https://carenginesimulator.com/firing-order-guide">Complete Firing Order &amp; Crankshaft Acoustics Guide</a></li>
+        <li><a href="https://carenginesimulator.com/revving-simulator">Online Car Revving &amp; Exhaust Backfire Simulator</a></li>
+        <li><a href="https://carenginesimulator.com/engine-sound-quiz">Daily Blind Engine Sound Identification Quiz</a></li>
+        <li><a href="https://github.com/naive-one/engine-firing-order-acoustics">Source Code on GitHub (MIT)</a></li>
+      </ul>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "engine-firing-order-acoustics",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency Go library, CLI, and MCP server for automotive engine firing-order acoustics and 6-speed gear ratios. Companion to RevDyno (carenginesimulator.com).",
+  "bin": {
+    "engine-acoustics": "./cli.mjs",
+    "engine-acoustics-mcp": "./mcp-server.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://carenginesimulator.com/"
+}
