@@ -53,6 +53,10 @@ node mcp-server.mjs
 - [RevDyno on Indie Hackers](https://www.indiehackers.com/product/revdyno)
 - [WebsiteLaunches Listing](https://websitelaunches.com/site/carenginesimulator.com)
 
+- [Glama MCP Server Directory](https://glama.ai/mcp/servers/naive-one/engine-firing-order-acoustics)
+- [MCPServers.org Listing](https://mcpservers.org/servers/naive-one/engine-firing-order-acoustics)
+- [RevDyno on DevHunt](https://devhunt.org/tool/revdyno)
+
 ## License
 
 MIT License — see [LICENSE](./LICENSE).
